@@ -1,0 +1,5 @@
+IP: 89.169.150.141;
+name_taski: https://taskiproject.nomorepartiesspace.ru;
+name_kittygram: https://kittygramproject.nomorepartiesspace.ru;
+login: admin;
+password: admin;
